@@ -1,0 +1,10 @@
+name: 02 - Workflow Events
+
+on: push
+
+jobs:
+  echo-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show the triffer
+        run: echo "I've been triggred by a(n) ${{github.event_namr}} events"
