@@ -5,4 +5,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Show OS name
-        run: echo "OS is ${{RUNNER_OS}}"
+        run: echo "OS is $RUNNER_OS"
