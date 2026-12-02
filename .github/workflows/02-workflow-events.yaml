@@ -7,4 +7,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Show the triffer
-        run: echo "I've been triggred by a(n) ${{github.event_namr}} events"
+        run: echo "I've been triggred by a(n) ${{github.event_name}} events"
